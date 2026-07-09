@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="video-container">
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="Vidio.mp4" type="video/mp4">
+        </video>
+        <div class="black-overlay"></div>
+    </div>
+
+    <div class="name-wrapper">
+        <h1 class="stm">STM</h1>
+        <h1 class="me">محمد عرفان اکبری</h1>
+    </div>
+
+    <div class="puzzle-form">
+        <div class="piece" id="typing-text">تخصص: بازی‌سازی و طراحی سایت</div>
+        <div class="stats-grid">
+            <div class="stat-card"><span>1+</span>سابقه</div>
+            <div class="stat-card"><span>9+</span>پروژه</div>
+            <div class="stat-card"><span>99٪</span>کیفیت</div>
+        </div>
+        
+        <div class="services-section">
+            <h3>خدمات طراحی سایت ما</h3>
+            <ul class="services-list">
+                <li>✅ طراحی فروشگاهی، شرکتی و شخصی</li>
+                <li>✅ بهینه‌سازی برای موبایل و کامپیوتر</li>
+                <li>✅ افزایش سرعت و امنیت سایت</li>
+                <li>✅ آموزش مدیریت + پشتیبانی ویژه</li>
+            </ul>
+            
+            <div class="why-us">
+                <h4>چرا تیم ما؟</h4>
+                <p>قیمت منصفانه | پرداخت مرحله‌ای | طراحی اختصاصی | گزارش لحظه‌ای پروژه</p>
+            </div>
+            
+            <div class="price-info">
+                <p>شروع قیمت: <b>از ۱ میلیون تومان</b></p>
+            </div>
+        </div>
+        <div class="social-links">
+            <a href="https://t.me/m_erfan_akbari" target="_blank">تلگرام</a>
+            <a href="#">اینستاگرام</a>
+            <a href="m_erfan_akbari">بله</a>
+        </div>
+        
+        
+        <div class="social-links">
+
+            <!-- این دکمه جدید برای صفحه مشتریان -->
+            <a href="customers.html" class="client-btn">رضایت مشتریان و نمونه‌کارها</a>
+        </div>
+
+        <div class="action-buttons">
+            <a href="https://rubika.ir/m_erfan_akbari" target="_blank" class="piece-btn-full">ارتباط و تماس</a>
+        </div>
+
+    <script>
+        const textElement = document.getElementById('typing-text');
+        const originalText = textElement.textContent;
+        textElement.textContent = '';
+        let i = 0;
+        function typeWriter() {
+            if (i < originalText.length) {
+                textElement.textContent += originalText.charAt(i);
+                i++;
+                setTimeout(typeWriter, 100);
+            }
+        }
+        setTimeout(typeWriter, 4500);
+    </script>
+    
+    
+</body>
+</html>
